@@ -196,3 +196,25 @@
     scroll-behavior: auto !important;
   }
 }
+
+/* Canpaths promo card */
+.cpx-card,.cpx-card *{box-sizing:border-box}
+.cpx-card{display:flex;flex-wrap:wrap;max-width:960px;margin:32px auto;overflow:hidden;background:#fff;border:1px solid #c3cfde;border-radius:16px;color:#1e293b;font-family:inherit;line-height:1.5;text-align:left}
+.cpx-card .cpx-body{flex:1 1 400px;min-width:0;padding:32px}
+.cpx-card .cpx-logo{display:inline-flex;align-items:center;gap:10px;color:#00204c;font-size:22px;font-weight:700;text-decoration:none}
+.cpx-card .cpx-logo img{display:block;width:auto;height:40px}
+.cpx-card .cpx-logo b{color:#e60012}
+.cpx-card h2{margin:20px 0 8px;color:#00204c;font-size:28px;font-weight:800;line-height:1.2}
+.cpx-card p{margin:0 0 16px;font-size:17px}
+.cpx-card ul{margin:0 0 24px;padding:0;list-style:none}
+.cpx-card li{position:relative;margin:0 0 8px;padding-left:28px;font-size:16px}
+.cpx-card li::before{content:"✓";position:absolute;left:0;color:#147a3a;font-weight:700}
+.cpx-card .cpx-actions{display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px;margin-bottom:16px}
+.cpx-card .cpx-btn{padding:14px 22px;background:#e60012;border-radius:10px;color:#fff;font-size:16px;font-weight:700;text-decoration:none}
+.cpx-card .cpx-btn:hover{background:#c90010}
+.cpx-card .cpx-link{padding:8px 0;color:#00204c;font-weight:600;text-decoration:underline}
+.cpx-card a:focus-visible{outline:3px solid #2563eb;outline-offset:2px}
+.cpx-card small{color:#475569;font-size:14px}
+.cpx-card .cpx-shot{position:relative;flex:1 1 300px;min-height:280px;overflow:hidden;background:#edf2f9}
+.cpx-card .cpx-shot img{position:absolute;top:32px;left:32px;width:calc(100% - 32px);max-width:none;height:auto;border-radius:10px 0 0 0;box-shadow:0 8px 30px rgba(0,32,76,.18)}
+@media(max-width:480px){.cpx-card .cpx-body{padding:24px 20px}.cpx-card h2{font-size:24px}.cpx-card .cpx-btn{width:100%;text-align:center}}

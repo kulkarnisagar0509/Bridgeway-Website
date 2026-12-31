@@ -8,6 +8,7 @@ import HowItWorks from '../components/HowItWorks.jsx'
 import PartnerColleges from '../components/PartnerColleges.jsx'
 import Partners from '../components/Partners.jsx'
 import WhoWeHelp from '../components/WhoWeHelp.jsx'
+import CanpathsCard from '../components/CanpathsCard.jsx'
 import Testimonials from '../components/Testimonials.jsx'
 import ConsultationCTA from '../components/ConsultationCTA.jsx'
 import PaymentCTA from '../components/PaymentCTA.jsx'
@@ -25,6 +26,7 @@ export default function Home() {
       <PartnerColleges />
       <Partners />
       <WhoWeHelp />
+      <CanpathsCard />
       <Testimonials />
       <ConsultationCTA />
       <PaymentCTA />
